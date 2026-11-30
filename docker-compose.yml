@@ -1,0 +1,7 @@
+﻿services:
+  shop-saathi:
+    build: .
+    container_name: shop-saathi
+    ports:
+      - "3000:80"
+    restart: unless-stopped
